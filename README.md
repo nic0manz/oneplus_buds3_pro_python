@@ -6,6 +6,10 @@ This is a small Python script for changing ANC modes, Sound Master EQ presets,
 BassWave settings, and reading battery information without opening the HeyMelody
 app.
 
+> Prefer a graphical app? Check out the **.NET (WPF) version** with a full UI,
+> live state sync and wear detection:
+> [oneplus_buds3_pro_dotnet](https://github.com/nic0manz/oneplus_buds3_pro_dotnet)
+
 ## Features
 
 - ANC on/off/transparency
